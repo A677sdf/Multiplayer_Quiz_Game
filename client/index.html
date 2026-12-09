@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تحدي المعلومات - لعبة جماعية</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <header>
+            <h1>🎮 تحدي المعلومات</h1>
+            <p>اختبر معلوماتك وتنافس مع أصدقائك!</p>
+        </header>
+
+        <section class="card">
+
+            <h2>الدخول إلى اللعبة</h2>
+
+            <label for="playerName">اسم اللاعب</label>
+            <input
+                type="text"
+                id="playerName"
+                placeholder="اكتبي اسمك"
+            >
+
+            <button onclick="createRoom()">إنشاء غرفة جديدة</button>
+
+            <hr>
+
+            <label for="roomCode">رمز الغرفة</label>
+            <input
+                type="text"
+                id="roomCode"
+                placeholder="أدخلي رمز الغرفة"
+            >
+
+            <button onclick="joinRoom()">دخول الغرفة</button>
+
+        </section>
+
+
+        <section class="card" id="game" style="display: none;">
+
+            <h2>غرفة اللعب</h2>
+
+            <p>
+                رمز الغرفة:
+                <strong id="displayRoom"></strong>
+            </p>
+
+            <h3>اللاعبون المشاركون</h3>
+            <ul id="playersList"></ul>
+
+            <button id="startButton" onclick="startGame()">
+                ابدأ اللعبة
+            </button>
+
+            <hr>
+
+            <h3 id="questionNumber"></h3>
+
+            <h2 id="questionText">بانتظار السؤال...</h2>
+
+            <div id="timer">
+                الوقت المتبقي: 20 ثانية
+            </div>
+
+            <div id="options"></div>
+
+            <p id="result"></p>
+
+            <h3 id="score">نقاطك: 0</h3>
+
+            <div id="leaderboard"></div>
+
+        </section>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

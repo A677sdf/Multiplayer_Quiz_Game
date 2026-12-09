@@ -1,0 +1,195 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Tahoma, Arial, sans-serif;
+    direction: rtl;
+    min-height: 100vh;
+    padding: 30px 15px;
+    background: linear-gradient(135deg, #101c3a, #174b75, #2879a8);
+    color: #24344d;
+}
+
+.container {
+    width: 100%;
+    max-width: 750px;
+    margin: auto;
+}
+
+header {
+    text-align: center;
+    color: white;
+    margin-bottom: 30px;
+}
+
+header h1 {
+    font-size: 36px;
+    margin-bottom: 12px;
+    text-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+header p {
+    font-size: 16px;
+    color: #dceeff;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    margin-bottom: 22px;
+    border-radius: 18px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.card h2 {
+    color: #174b75;
+    margin-bottom: 18px;
+}
+
+.card h3 {
+    margin: 18px 0 12px;
+    color: #174b75;
+}
+
+label {
+    display: block;
+    margin: 12px 0 8px;
+    font-weight: bold;
+}
+
+input {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #cbd5e1;
+    border-radius: 10px;
+    font-size: 16px;
+    margin-bottom: 12px;
+    outline: none;
+}
+
+input:focus {
+    border-color: #2584bd;
+    box-shadow: 0 0 0 3px rgba(37, 132, 189, 0.12);
+}
+
+button {
+    width: 100%;
+    padding: 13px;
+    margin: 8px 0;
+    border: none;
+    border-radius: 10px;
+    background: #17699e;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover {
+    background: #104c75;
+    transform: translateY(-2px);
+}
+
+button:disabled {
+    background: #aab6c2;
+    cursor: not-allowed;
+    transform: none;
+}
+
+
+hr {
+    border: none;
+    border-top: 1px solid #e2e8f0;
+    margin: 22px 0;
+}
+
+#playersList {
+    padding-right: 22px;
+    line-height: 2;
+}
+
+#questionNumber {
+    text-align: center;
+    color: #2584bd;
+}
+
+#questionText {
+    text-align: center;
+    color: #1e293b;
+    line-height: 1.7;
+    margin: 22px 0;
+}
+
+#timer {
+    text-align: center;
+    background: #e8f4fc;
+    color: #17699e;
+    padding: 14px;
+    border-radius: 12px;
+    font-size: 20px;
+    font-weight: bold;
+    margin: 18px 0;
+}
+
+#options {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+}
+
+#options button {
+    margin: 0;
+    background: #edf5fb;
+    color: #174b75;
+    border: 2px solid #d4e5f2;
+}
+
+#options button:hover:not(:disabled) {
+    background: #17699e;
+    color: white;
+}
+
+#result {
+    text-align: center;
+    font-weight: bold;
+    margin: 18px 0;
+    color: #17699e;
+}
+
+#score {
+    text-align: center;
+    background: #f0f7ff;
+    padding: 12px;
+    border-radius: 10px;
+}
+
+#leaderboard {
+    margin-top: 20px;
+    text-align: center;
+}
+
+#leaderboard p {
+    background: #f0f7ff;
+    margin: 8px 0;
+    padding: 12px;
+    border-radius: 10px;
+    font-weight: bold;
+}
+
+@media (max-width: 500px) {
+    header h1 {
+        font-size: 27px;
+    }
+
+    .card {
+        padding: 18px;
+    }
+
+    #options {
+        grid-template-columns: 1fr;
+    }
+}
