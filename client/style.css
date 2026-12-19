@@ -1,3 +1,4 @@
+
 * {
     margin: 0;
     padding: 0;
@@ -9,8 +10,8 @@ body {
     direction: rtl;
     min-height: 100vh;
     padding: 30px 15px;
-    background: linear-gradient(135deg, #101c3a, #174b75, #2879a8);
-    color: #24344d;
+    background: linear-gradient(135deg, #080d20, #111b3a, #20245a);
+    color: #f1f5f9;
 }
 
 .container {
@@ -21,118 +22,183 @@ body {
 
 header {
     text-align: center;
-    color: white;
     margin-bottom: 30px;
 }
 
 header h1 {
     font-size: 36px;
     margin-bottom: 12px;
-    text-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+    color: #ffffff;
+    text-shadow: 0 4px 15px rgba(99, 102, 241, 0.5);
 }
 
 header p {
     font-size: 16px;
-    color: #dceeff;
+    color: #cbd5e1;
 }
 
 .card {
-    background: white;
-    padding: 25px;
+    background: linear-gradient(145deg, #192344, #151d38);
+    padding: 28px;
     margin-bottom: 22px;
-    border-radius: 18px;
-    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    border: 1px solid #34436b;
+    border-radius: 20px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.35);
 }
 
 .card h2 {
-    color: #174b75;
+    color: #a5b4fc;
     margin-bottom: 18px;
 }
 
 .card h3 {
     margin: 18px 0 12px;
-    color: #174b75;
+    color: #c4b5fd;
+}
+
+.card p {
+    line-height: 1.8;
+    color: #cbd5e1;
 }
 
 label {
     display: block;
-    margin: 12px 0 8px;
+    margin: 14px 0 8px;
     font-weight: bold;
+    color: #e2e8f0;
 }
 
-input {
+input,
+select {
     width: 100%;
-    padding: 13px;
-    border: 1px solid #cbd5e1;
+    padding: 14px;
+    border: 1px solid #475569;
     border-radius: 10px;
     font-size: 16px;
     margin-bottom: 12px;
     outline: none;
+    background: #0f172a;
+    color: white;
+    font-family: inherit;
+    transition: 0.2s;
 }
 
-input:focus {
-    border-color: #2584bd;
-    box-shadow: 0 0 0 3px rgba(37, 132, 189, 0.12);
+input:focus,
+select:focus {
+    border-color: #818cf8;
+    box-shadow: 0 0 0 3px rgba(129, 140, 248, 0.15);
+}
+
+select {
+    cursor: pointer;
 }
 
 button {
     width: 100%;
-    padding: 13px;
+    padding: 14px;
     margin: 8px 0;
     border: none;
-    border-radius: 10px;
-    background: #17699e;
+    border-radius: 11px;
+    background: linear-gradient(135deg, #6366f1, #8b5cf6);
     color: white;
     font-size: 16px;
     font-weight: bold;
     cursor: pointer;
     transition: 0.2s;
+    font-family: inherit;
 }
 
-button:hover {
-    background: #104c75;
+button:hover:not(:disabled) {
+    background: linear-gradient(135deg, #4f46e5, #7c3aed);
     transform: translateY(-2px);
 }
 
 button:disabled {
-    background: #aab6c2;
+    background: #475569;
     cursor: not-allowed;
     transform: none;
 }
 
-
 hr {
     border: none;
-    border-top: 1px solid #e2e8f0;
+    border-top: 1px solid #34436b;
     margin: 22px 0;
 }
 
+#displayRoom {
+    text-align: center;
+    font-size: 32px;
+    letter-spacing: 5px;
+    color: #fbbf24;
+    background: #0f172a;
+    padding: 15px;
+    border-radius: 12px;
+    margin: 12px 0;
+}
+
 #playersList {
-    padding-right: 22px;
-    line-height: 2;
+    list-style: none;
+    padding: 0;
+    margin: 15px 0;
+}
+
+#playersList li {
+    background: #222e50;
+    border: 1px solid #34436b;
+    padding: 12px;
+    margin: 8px 0;
+    border-radius: 10px;
+    color: #e2e8f0;
 }
 
 #questionNumber {
     text-align: center;
-    color: #2584bd;
+    color: #a5b4fc;
 }
 
 #questionText {
     text-align: center;
-    color: #1e293b;
-    line-height: 1.7;
-    margin: 22px 0;
+    color: #ffffff;
+    line-height: 1.8;
+    margin: 25px 0;
+    font-size: 23px;
 }
 
 #timer {
     text-align: center;
-    background: #e8f4fc;
-    color: #17699e;
-    padding: 14px;
+    background: #25234f;
+    color: #c4b5fd;
+    padding: 15px;
+    border: 1px solid #5145a5;
     border-radius: 12px;
     font-size: 20px;
     font-weight: bold;
     margin: 18px 0;
+}
+
+.first-correct {
+    text-align: center;
+    padding: 14px;
+    margin: 15px 0;
+    border-radius: 12px;
+    background: linear-gradient(135deg, #164e63, #155e75);
+    border: 1px solid #38bdf8;
+    color: #e0f2fe;
+    font-size: 17px;
+    font-weight: bold;
+    animation: announcement 0.5s ease;
+}
+
+@keyframes announcement {
+    from {
+        opacity: 0;
+        transform: scale(0.9);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
 }
 
 #options {
@@ -143,46 +209,148 @@ hr {
 
 #options button {
     margin: 0;
-    background: #edf5fb;
-    color: #174b75;
-    border: 2px solid #d4e5f2;
+    background: #222e50;
+    color: #e0e7ff;
+    border: 1px solid #475569;
 }
 
 #options button:hover:not(:disabled) {
-    background: #17699e;
+    background: #4f46e5;
     color: white;
+}
+
+#options button:disabled {
+    opacity: 0.65;
 }
 
 #result {
     text-align: center;
     font-weight: bold;
+    line-height: 1.8;
     margin: 18px 0;
-    color: #17699e;
+    color: #a5b4fc;
 }
 
-#score {
-    text-align: center;
-    background: #f0f7ff;
-    padding: 12px;
-    border-radius: 10px;
-}
+/* شاشة النتائج النهائية */
 
-#leaderboard {
-    margin-top: 20px;
+#resultsScreen {
     text-align: center;
 }
 
-#leaderboard p {
-    background: #f0f7ff;
-    margin: 8px 0;
-    padding: 12px;
-    border-radius: 10px;
+#winnerCelebration {
+    padding: 22px 12px;
+    margin-bottom: 20px;
+    background: linear-gradient(135deg, #30275d, #493477);
+    border: 1px solid #8b5cf6;
+    border-radius: 16px;
+    animation: winnerGlow 2s ease-in-out infinite alternate;
+}
+
+@keyframes winnerGlow {
+    from {
+        box-shadow: 0 0 8px rgba(139, 92, 246, 0.3);
+        transform: scale(1);
+    }
+
+    to {
+        box-shadow: 0 0 25px rgba(251, 191, 36, 0.45);
+        transform: scale(1.015);
+    }
+}
+
+#winnerTitle {
+    color: #fbbf24;
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+#winnerMessage {
+    color: #ffffff;
+    font-size: 19px;
     font-weight: bold;
 }
 
+#roundInfo {
+    color: #c4b5fd;
+    margin: 20px 0;
+}
+
+#finalRanking {
+    margin: 20px 0;
+}
+
+.ranking-row {
+    background: #222e50;
+    border: 1px solid #34436b;
+    padding: 15px;
+    margin: 12px 0;
+    border-radius: 12px;
+    text-align: right;
+    transition: 0.2s;
+}
+
+.ranking-row h3 {
+    color: #e0e7ff;
+    margin: 0 0 8px;
+}
+
+.ranking-row p {
+    color: #fbbf24;
+    font-weight: bold;
+}
+
+.ranking-row.first-place {
+    background: linear-gradient(135deg, #493b22, #554322);
+    border: 2px solid #fbbf24;
+    box-shadow: 0 5px 20px rgba(251, 191, 36, 0.15);
+}
+
+.ranking-row.first-place h3 {
+    color: #fcd34d;
+}
+
+#fastestPlayer {
+    background: #172b46;
+    border: 1px solid #38bdf8;
+    border-radius: 12px;
+    padding: 15px;
+    margin: 20px 0;
+    color: #7dd3fc;
+    font-weight: bold;
+    line-height: 1.8;
+}
+
+#hostMessage {
+    text-align: center;
+    margin: 15px 0;
+    color: #cbd5e1;
+}
+
+#harderButton {
+    background: linear-gradient(135deg, #059669, #10b981);
+}
+
+#harderButton:hover:not(:disabled) {
+    background: linear-gradient(135deg, #047857, #059669);
+}
+
+#replayButton {
+    background: linear-gradient(135deg, #6366f1, #8b5cf6);
+}
+
+/* الهواتف */
+
 @media (max-width: 500px) {
+    body {
+        padding: 20px 12px;
+    }
+
     header h1 {
         font-size: 27px;
+    }
+
+    header p {
+        font-size: 14px;
     }
 
     .card {
@@ -191,5 +359,23 @@ hr {
 
     #options {
         grid-template-columns: 1fr;
+    }
+
+    #questionText {
+        font-size: 20px;
+    }
+
+    #winnerTitle {
+        font-size: 23px;
+    }
+
+    #winnerMessage {
+        font-size: 16px;
+    }
+
+    input,
+    select,
+    button {
+        font-size: 15px;
     }
 }
